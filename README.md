@@ -1,6 +1,3 @@
- HEAD
-# my-project
-learning DevOps
+My project
 
-# MyDevOps Portfolio
-
+To learn DevOps
